@@ -95,13 +95,13 @@ def signup():
         session['password'] = password
 
         msg = random_code
-        email = "feedbackanalyzerproductions@gmail.com"
+        email = "" # change the email to your verification email
         subject = "confirmation code "
         text = f"{subject}\n {msg}"
 
         server = smtplib.SMTP("smtp.gmail.com", 587)
         server.starttls()
-        server.login(email, "zlth chyh xxtu sqcw")
+        server.login(email, "") # fill the gap with your actual password
         server.sendmail(email, mail, text)
         print("code send")
 
